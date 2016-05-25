@@ -1,2 +1,3 @@
 # Folder Remover
-## Your fast way to remove annoying folders
+> Your fast way to remove annoying folders
+
